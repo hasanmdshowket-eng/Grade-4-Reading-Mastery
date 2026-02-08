@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade 4 English Reading Skills: Thai Bilingual Context</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* CHANGED: Font family set to Times New Roman */
+        body { 
+            font-family: 'Times New Roman', Times, serif; 
+            background-color: #F3F4F6; 
+        }
+        
+        /* Utility to ensure charts don't overflow */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px; /* Max width to prevent excessive stretching */
+            height: 350px;    /* Default height */
+            margin-left: auto;
+            margin-right: auto;
+            background-color: white;
+            border-radius: 0.5rem;
+            padding: 1rem;
+        }
+        @media (min-width: 768px) {
+            .chart-container { height: 400px; }
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #4F46E5; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #4338ca; }
+    </style>
+    <!-- 
+        PALETTE: "Academic Vibrance"
+        Primary Blue: #4F46E5 (Indigo-600)
+        Accent Yellow: #F59E0B (Amber-500)
+        Growth Green: #10B981 (Emerald-500)
+        Alert Red: #EF4444 (Red-500)
+    -->
+</head>
+<body class="text-gray-800">
+
+    <!-- HERO SECTION -->
+    <header class="bg-indigo-600 text-white pt-16 pb-12 px-4 shadow-lg">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-black mb-4 tracking-tight">READING MASTERY</h1>
+            <h2 class="text-xl md:text-2xl font-bold text-indigo-100 mb-8">Passage Reading Skills for Grade 4 Thai Bilingual Students</h2>
+            <div class="inline-block bg-indigo-800 rounded-full px-6 py-2 text-sm font-bold uppercase tracking-wide border border-indigo-400">
+                Target: CEFR Level A1 (Movers) to A2 (Flyers)
+            </div>
+            <p class="mt-6 max-w-2xl mx-auto text-indigo-100 text-lg italic">
+                At age 9-10, students transition from "learning to read" to "reading to learn." For Thai bilingual students, this involves mastering 
+                distinct phonics rules, expanding vocabulary to ~1,000 words, and navigating English syntax that differs significantly from Thai.
+            </p>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT GRID -->
+    <main class="max-w-6xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+
+        <!-- SECTION 1: THE SKILL LANDSCAPE (RADAR CHART) -->
+        <section class="col-span-1 md:col-span-2 bg-white rounded-xl shadow-md p-8 border-t-8 border-indigo-500">
+            <div class="mb-6">
+                <h3 class="text-2xl font-bold text-gray-900 flex items-center gap-2">
+                    <span class="text-3xl">🎯</span> The 5-Point Proficiency Profile
+                </h3>
+                <p class="text-gray-600 mt-2 text-lg">
+                    According to Cambridge Young Learners standards, a Grade 4 student is not just memorizing words. They must balance five distinct cognitive skills. 
+                    Thai students often excel at decoding but struggle with inference due to cultural context gaps.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <!-- Text Explanation -->
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <div class="bg-indigo-100 p-2 rounded text-xl">🔍</div>
+                        <div>
+                            <h4 class="font-bold text-indigo-900 text-lg">Scanning & Skimming</h4>
+                            <p class="text-base text-gray-600">Quickly locating names, dates, or the "main idea" without reading every word.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="bg-indigo-100 p-2 rounded text-xl">🧩</div>
+                        <div>
+                            <h4 class="font-bold text-indigo-900 text-lg">Inference (Reading Between Lines)</h4>
+                            <p class="text-base text-gray-600">Guessing meaning from context. This is the hardest skill for L2 learners.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="bg-indigo-100 p-2 rounded text-xl">⚡</div>
+                        <div>
+                            <h4 class="font-bold text-indigo-900 text-lg">Fluency & Phonics</h4>
+                            <p class="text-base text-gray-600">Moving past "sounding out" to recognizing sight words instantly.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visualization -->
+                <div class="chart-container">
+                    <canvas id="skillsRadarChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: VOCABULARY GROWTH (BAR CHART) -->
+        <section class="bg-white rounded-xl shadow-md p-6 border-l-4 border-emerald-500">
+            <h3 class="text-xl font-bold text-gray-900 mb-2">📚 Vocabulary Architecture</h3>
+            <p class="text-base text-gray-600 mb-6">
+                The leap from Grade 3 (Starters) to Grade 4 (Movers/Flyers) requires doubling the active vocabulary bank.
+                Success depends on recognizing high-frequency words instantly.
+            </p>
+            <div class="chart-container" style="height: 300px;">
+                <canvas id="vocabBarChart"></canvas>
+            </div>
+            <div class="mt-4 bg-emerald-50 p-4 rounded text-base text-emerald-800 border border-emerald-100">
+                <strong>Key Insight:</strong> A Grade 4 student needs ~1,000 words to comprehend simple stories comfortably.
+            </div>
+        </section>
+
+        <!-- SECTION 3: THAI LEARNER CHALLENGES (HORIZONTAL BAR) -->
+        <section class="bg-white rounded-xl shadow-md p-6 border-l-4 border-amber-500">
+            <h3 class="text-xl font-bold text-gray-900 mb-2">🚧 Hurdles for Thai Speakers</h3>
+            <p class="text-base text-gray-600 mb-6">
+                English and Thai have vastly different roots. These "Interference Points" cause the most friction in reading comprehension for Thai students.
+            </p>
+            <div class="chart-container" style="height: 300px;">
+                <canvas id="thaiChallengesChart"></canvas>
+            </div>
+            <div class="mt-4 bg-amber-50 p-4 rounded text-base text-amber-800 border border-amber-100">
+                <strong>Why?</strong> Thai has no final consonant clusters (e.g., "texts") and no verb conjugations for time, making English endings hard to "hear" when reading silently.
+            </div>
+        </section>
+
+        <!-- SECTION 4: READING DIET (DOUGHNUT) -->
+        <section class="col-span-1 md:col-span-2 bg-indigo-50 rounded-xl shadow-inner p-8 border border-indigo-100">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <div class="md:col-span-1">
+                    <h3 class="text-2xl font-bold text-indigo-900 mb-4">📖 The Balanced Reading Diet</h3>
+                    <p class="text-gray-700 mb-4 text-lg">
+                        To hit CEFR A2, students shouldn't just read textbooks. They need a mix of narrative flow and factual information extraction.
+                    </p>
+                    <ul class="space-y-2 text-base text-gray-600">
+                        <li class="flex items-center gap-2"><span class="w-3 h-3 bg-blue-500 rounded-full"></span> <strong>Narrative (Stories):</strong> Builds flow and empathy.</li>
+                        <li class="flex items-center gap-2"><span class="w-3 h-3 bg-amber-400 rounded-full"></span> <strong>Dialogues:</strong> Critical for "everyday" language (A1/A2 focus).</li>
+                        <li class="flex items-center gap-2"><span class="w-3 h-3 bg-emerald-500 rounded-full"></span> <strong>Factual/CLIL:</strong> Reading for information (Science/History).</li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2">
+                    <div class="chart-container" style="max-width: 450px;">
+                        <canvas id="contentDoughnutChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: THE STRATEGY TIMELINE (HTML/CSS) -->
+        <section class="col-span-1 md:col-span-2 bg-white rounded-xl shadow-md p-8">
+            <h3 class="text-2xl font-bold text-gray-900 text-center mb-10">🚀 The Daily Comprehension Routine</h3>
+            
+            <div class="relative">
+                <!-- Vertical Line -->
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-1 bg-gray-200"></div>
+
+                <!-- Step 1 -->
+                <div class="relative flex flex-col md:flex-row items-center justify-between mb-8 group">
+                    <div class="order-1 w-full md:w-5/12 text-center md:text-right pr-0 md:pr-8">
+                        <h4 class="font-bold text-lg text-indigo-600">1. Prediction (Pre-Read)</h4>
+                        <p class="text-base text-gray-500">Look at the title and pictures. Ask: "What will this be about?" Activates background knowledge.</p>
+                    </div>
+                    <div class="order-1 w-10 h-10 bg-indigo-600 rounded-full border-4 border-white shadow flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">1</div>
+                    <div class="order-1 w-full md:w-5/12 pl-0 md:pl-8 opacity-0"></div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative flex flex-col md:flex-row items-center justify-between mb-8">
+                    <div class="order-1 w-full md:w-5/12 text-center md:text-right pr-0 md:pr-8 opacity-0"></div>
+                    <div class="order-1 w-10 h-10 bg-amber-500 rounded-full border-4 border-white shadow flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">2</div>
+                    <div class="order-1 w-full md:w-5/12 pl-0 md:pl-8 text-center md:text-left">
+                        <h4 class="font-bold text-lg text-amber-600">2. Gist Reading (Skim)</h4>
+                        <p class="text-base text-gray-500">Read quickly once. Don't stop for unknown words. Just get the general feeling.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative flex flex-col md:flex-row items-center justify-between mb-8">
+                    <div class="order-1 w-full md:w-5/12 text-center md:text-right pr-0 md:pr-8">
+                        <h4 class="font-bold text-lg text-emerald-600">3. Detail Hunt (Scan)</h4>
+                        <p class="text-base text-gray-500">Look for specific keywords, names, or answers to questions. Circle them.</p>
+                    </div>
+                    <div class="order-1 w-10 h-10 bg-emerald-500 rounded-full border-4 border-white shadow flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">3</div>
+                    <div class="order-1 w-full md:w-5/12 pl-0 md:pl-8 opacity-0"></div>
+                </div>
+
+                 <!-- Step 4 -->
+                 <div class="relative flex flex-col md:flex-row items-center justify-between">
+                    <div class="order-1 w-full md:w-5/12 text-center md:text-right pr-0 md:pr-8 opacity-0"></div>
+                    <div class="order-1 w-10 h-10 bg-indigo-900 rounded-full border-4 border-white shadow flex items-center justify-center text-white font-bold z-10 my-4 md:my-0">4</div>
+                    <div class="order-1 w-full md:w-5/12 pl-0 md:pl-8 text-center md:text-left">
+                        <h4 class="font-bold text-lg text-indigo-900">4. Vocabulary Check</h4>
+                        <p class="text-base text-gray-500">Only now, look up 3-5 unknown words that appeared multiple times.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-gray-400 py-8 text-center text-sm">
+        <p>Reference: Cambridge English Young Learners (YLE) Handbook & CEFR Framework Guidelines.</p>
+        <p class="mt-2">Generated for Grade 4 Thai Bilingual Education Analysis.</p>
+    </footer>
+
+    <!-- CHART CONFIGURATION SCRIPT -->
+    <script>
+        // --- 0. Global Chart Font Configuration (Update to Times New Roman) ---
+        Chart.defaults.font.family = "'Times New Roman', Times, serif";
+        Chart.defaults.font.size = 14; // Slightly larger for readability in serif
+        Chart.defaults.color = '#374151';
+
+        // --- 1. Label Processing Utility (Mandatory for wrapping long text) ---
+        function splitLabel(str, maxChars) {
+            if (str.length <= maxChars) return str;
+            const words = str.split(' ');
+            const lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if (currentLine.length + 1 + words[i].length <= maxChars) {
+                    currentLine += ' ' + words[i];
+                } else {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+
+        // --- 2. Tooltip Callback Config (Mandatory) ---
+        const tooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        // --- CHART 1: SKILLS RADAR CHART ---
+        const ctxRadar = document.getElementById('skillsRadarChart').getContext('2d');
+        const radarLabels = [
+            'Phonics Decoding', 
+            'Sight Word Recognition', 
+            'Understanding Main Ideas', 
+            'Finding Specific Details', 
+            'Inference & Context Clues'
+        ].map(l => splitLabel(l, 16));
+
+        new Chart(ctxRadar, {
+            type: 'radar',
+            data: {
+                labels: radarLabels,
+                datasets: [{
+                    label: 'Target Proficiency (Grade 4)',
+                    data: [90, 85, 75, 80, 60],
+                    backgroundColor: 'rgba(79, 70, 229, 0.2)', // Indigo-600 low alpha
+                    borderColor: '#4F46E5',
+                    pointBackgroundColor: '#4F46E5',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: '#4F46E5'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { color: '#E5E7EB' },
+                        grid: { color: '#E5E7EB' },
+                        pointLabels: {
+                            font: { size: 13, family: "'Times New Roman', Times, serif", weight: 'bold' },
+                            color: '#111827' // Darker for serif readability
+                        },
+                        suggestedMin: 0,
+                        suggestedMax: 100
+                    }
+                },
+                plugins: {
+                    tooltip: tooltipConfig,
+                    legend: { display: false }
+                }
+            }
+        });
+
+        // --- CHART 2: VOCABULARY BAR CHART ---
+        const ctxBar = document.getElementById('vocabBarChart').getContext('2d');
+        new Chart(ctxBar, {
+            type: 'bar',
+            data: {
+                labels: ['Pre-A1 (Starters)', 'A1 (Movers)', 'A2 (Flyers)'],
+                datasets: [{
+                    label: 'Target Word Count',
+                    data: [450, 900, 1400],
+                    backgroundColor: [
+                        '#D1D5DB', // Gray (Past)
+                        '#4F46E5', // Indigo (Current Target)
+                        '#10B981'  // Emerald (Future Goal)
+                    ],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'Number of Words', font: { weight: 'bold' } }
+                    }
+                },
+                plugins: {
+                    tooltip: tooltipConfig,
+                    legend: { display: false }
+                }
+            }
+        });
+
+        // --- CHART 3: THAI CHALLENGES HORIZONTAL BAR ---
+        const ctxHBar = document.getElementById('thaiChallengesChart').getContext('2d');
+        const thaiLabels = [
+            'Final Consonant Sounds',
+            'Past Tense Endings (-ed)',
+            'Plural Endings (-s/-es)',
+            'Complex Sentence Structure',
+            'Idioms & Phrasal Verbs'
+        ].map(l => splitLabel(l, 16));
+
+        new Chart(ctxHBar, {
+            type: 'bar',
+            data: {
+                labels: thaiLabels,
+                datasets: [{
+                    label: 'Difficulty Rating (1-10)',
+                    data: [9, 8, 7, 6, 8],
+                    backgroundColor: '#F59E0B', // Amber
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                indexAxis: 'y', // Makes it horizontal
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        max: 10,
+                        title: { display: true, text: 'Difficulty Level', font: { weight: 'bold' } }
+                    }
+                },
+                plugins: {
+                    tooltip: tooltipConfig,
+                    legend: { display: false }
+                }
+            }
+        });
+
+        // --- CHART 4: CONTENT DOUGHNUT ---
+        const ctxDoughnut = document.getElementById('contentDoughnutChart').getContext('2d');
+        const contentLabels = [
+            'Fiction / Stories', 
+            'Dialogues / Comics', 
+            'Factual / Science Text'
+        ].map(l => splitLabel(l, 16));
+
+        new Chart(ctxDoughnut, {
+            type: 'doughnut',
+            data: {
+                labels: contentLabels,
+                datasets: [{
+                    data: [50, 20, 30],
+                    backgroundColor: [
+                        '#3B82F6', // Blue
+                        '#FBBF24', // Amber
+                        '#10B981'  // Green
+                    ],
+                    borderWidth: 0,
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    tooltip: tooltipConfig,
+                    legend: {
+                        position: 'bottom',
+                        labels: { padding: 20, usePointStyle: true, font: { weight: 'bold' } }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
